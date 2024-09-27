@@ -3,18 +3,18 @@
 This guide covers how to create a blog using Next.js that supports AMP and non-AMP versions of each post, integrates with a MySQL database, and includes SEO features such as Open Graph, Twitter Cards, and structured data for search engines.
 
 == Table of Contents ==
-# [[#Project Overview|Project Overview]]
-# [[#Prerequisites|Prerequisites]]
-# [[#Project Setup|Project Setup]]
-# [[#Folder Structure|Folder Structure]]
-# [[#MySQL Database Setup|MySQL Database Setup]]
-# [[#Database Connection Helper|Database Connection Helper]]
-# [[#Reusable Components|Reusable Components]]
-# [[#Non-AMP Page|Non-AMP Page]]
-# [[#AMP Page|AMP Page]]
-# [[#SEO Enhancements|SEO Enhancements]]
-# [[#Running the Project|Running the Project]]
-# [[#Conclusion|Conclusion]]
+1. **[Project Overview](#project-overview)**
+2. **[Prerequisites](#prerequisites)**
+3. **[Project Setup](#project-setup)**
+4. **[Folder Structure](#folder-structure)**
+5. **[MySQL Database Setup](#mysql-database-setup)**
+6. **[Database Connection Helper](#database-connection-helper)**
+7. **[Reusable Components](#reusable-components)**
+8. **[Non-AMP Page](#non-amp-page)**
+9. **[AMP Page](#amp-page)**
+10. **[SEO Enhancements](#seo-enhancements)**
+11. **[Running the Project](#running-the-project)**
+12. **[Conclusion](#conclusion)**
 
 == Project Overview ==
 We will build a blog with AMP and non-AMP versions for each post:
