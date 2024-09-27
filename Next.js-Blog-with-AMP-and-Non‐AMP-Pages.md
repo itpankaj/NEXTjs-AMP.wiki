@@ -16,7 +16,7 @@ This guide covers how to create a blog using Next.js that supports AMP and non-A
 11. **[Running the Project](#running-the-project)**
 12. **[Conclusion](#conclusion)**
 
-== Project Overview ==
+== Project Overview == 
 We will build a blog with AMP and non-AMP versions for each post:
 
 * '''Non-AMP URL''': https://www.examplesite.com/posts/post-slug
